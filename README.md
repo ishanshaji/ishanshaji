@@ -24,5 +24,5 @@ JavaScript (ESNext) · Node.js · Chrome Extensions (Manifest V3 & File System A
 #### 📫 Say Hi
 
 * **LinkedIn:** ishan-shaji-952963428
-* **X (Twitter):** @YOUR_X_HANDLE
+* **X (Twitter):** https://x.com/IshannShaji
 * **GitHub:** @ishanshaji
