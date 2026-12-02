@@ -4,7 +4,7 @@ I build fast, practical developer tools, browser extensions, and campus web apps
 
 #### 🛠 What I've Built
 
-ProjectWhat it does
+
 ****prompt-fs****
 Zero-dependency Manifest V3 Chrome extension connecting 9 AI web chats (AI Studio, Claude, ChatGPT, Gemini, DeepSeek) directly to local project folders. Features SEARCH/REPLACE patch diffs, nested .gitignore parsing, token estimates, conflict checks, and multi-batch undo.
 
