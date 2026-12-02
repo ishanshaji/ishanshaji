@@ -14,6 +14,4 @@ JavaScript · Chrome Extensions · Web apps
 Currently
 Polishing my projects and shipping them to real users
 Getting into open source (aiming for GSoC)
-Say hi
-GitHub: @ishanshaji
-Add your X / LinkedIn / email here
+
